@@ -19,5 +19,5 @@ window.SITIO_CONFIG = {
     endpointFormulario: "",
     // ID de medición de Google Analytics 4 (empieza con "G-"). Ej: "G-AB12CD34EF"
     // Si está vacío, la analítica no se carga.
-    ga4: ""
+    ga4: "G-5DS89TLQFZ"
 };
