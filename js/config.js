@@ -16,5 +16,8 @@ window.SITIO_CONFIG = {
     horario: "",
     // URL de tu servicio de formularios (ej: "https://formspree.io/f/xxxxxx")
     // Si está vacío pero hay email, el formulario abre el correo del cliente.
-    endpointFormulario: ""
+    endpointFormulario: "",
+    // ID de medición de Google Analytics 4 (empieza con "G-"). Ej: "G-AB12CD34EF"
+    // Si está vacío, la analítica no se carga.
+    ga4: ""
 };

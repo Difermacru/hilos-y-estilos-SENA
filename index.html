@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Política de seguridad: solo permite recursos propios y las fuentes de Google -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'none'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action 'self' https://formspree.io; base-uri 'none'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#A64F3C">
     <meta name="description" content="Confección de prendas personalizadas, arreglos y diseño a medida con atención a cada detalle.">
@@ -12,8 +12,12 @@
     <meta property="og:locale" content="es_CL">
     <meta property="og:title" content="Hilos & Estilos | Moda y costura a la medida">
     <meta property="og:description" content="Confección de prendas personalizadas, arreglos y diseño a medida con atención a cada detalle.">
-    <meta property="og:image" content="assetes/imagenes/maquina.jpg">
+    <meta property="og:image" content="https://hilosyestilossena.vercel.app/assetes/imagenes/maquina.jpg">
+    <meta property="og:url" content="https://hilosyestilossena.vercel.app/">
+    <meta property="og:site_name" content="Hilos & Estilos">
     <meta name="robots" content="index, follow">
+    <!-- Verificación de Google Search Console: pega aquí la etiqueta <meta name="google-site-verification" ...> -->
+    <link rel="canonical" href="https://hilosyestilossena.vercel.app/">
     <title>Hilos & Estilos | Moda y costura a la medida</title>
     <link rel="icon" href="assetes/imagenes/logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,6 +103,7 @@
 
     <div id="footer"></div>
     <script src="js/config.js"></script>
+    <script src="js/analytics.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

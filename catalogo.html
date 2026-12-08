@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Política de seguridad: solo permite recursos propios y las fuentes de Google -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'none'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action 'self' https://formspree.io; base-uri 'none'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#A64F3C">
     <meta name="description" content="Catálogo de vestidos, diseño a medida y arreglos de Hilos & Estilos.">
@@ -12,8 +12,11 @@
     <meta property="og:locale" content="es_CL">
     <meta property="og:title" content="Catálogo | Hilos & Estilos">
     <meta property="og:description" content="Catálogo de vestidos, diseño a medida y arreglos de Hilos & Estilos.">
-    <meta property="og:image" content="assetes/imagenes/maquina.jpg">
+    <meta property="og:image" content="https://hilosyestilossena.vercel.app/assetes/imagenes/maquina.jpg">
+    <meta property="og:url" content="https://hilosyestilossena.vercel.app/catalogo.html">
+    <meta property="og:site_name" content="Hilos & Estilos">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://hilosyestilossena.vercel.app/catalogo.html">
     <title>Catálogo | Hilos & Estilos</title>
     <link rel="icon" href="assetes/imagenes/logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -82,6 +85,7 @@
 
     <div id="footer"></div>
     <script src="js/config.js"></script>
+    <script src="js/analytics.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

@@ -359,6 +359,10 @@
                     throw new Error("Formulario sin configurar");
                 }
                 ultimoEnvio = Date.now();
+                // Registra en Google Analytics la cotización enviada (si la analítica está activa)
+                if (typeof window.registrarEvento === "function") {
+                    window.registrarEvento("generate_lead", { asunto: form.elements["asunto"].value });
+                }
                 estado.className = "mensaje-estado ok";
                 estado.textContent = "¡Gracias! Recibimos tu mensaje y te responderemos pronto.";
                 form.reset();

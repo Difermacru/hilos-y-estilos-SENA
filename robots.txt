@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hilosyestilossena.vercel.app/sitemap.xml
